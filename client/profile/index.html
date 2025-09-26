@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>home</title>
+
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+
+   <!-- custom css file link  -->
+   <link rel="stylesheet" href="/.global/style.css">
+
+</head>
+<body>
+
+   <header class="header">
+   
+      <section class="flex">
+   
+         <a href="/" class="logo">Health<span>Care</span></a>
+   
+         <form action="search" method="post" class="search-form">
+            <input type="text" name="search_box" required placeholder="search courses..." maxlength="100">
+            <button type="submit" class="fas fa-search"></button>
+         </form>
+   
+         <div class="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+            <div id="search-btn" class="fas fa-search"></div>
+            <div id="user-btn" class="fas fa-user"></div>
+            <div id="toggle-btn" class="fas fa-sun"></div>
+         </div>
+   
+         <div class="profile">
+            <img src="/images/pic-1.jpg" class="image" alt="">
+            <h3 class="name">Nguyễn Văn A</h3>
+            <p class="role"> </p>
+            <a href="/profile" class="btn">view profile</a>
+            <div class="flex-btn">
+               <a href="/login" class="option-btn">login</a>
+               <a href="/register" class="option-btn">register</a>
+            </div>
+         </div>
+   
+      </section>
+   
+   </header>   
+   
+   <div class="side-bar">
+   
+      <div id="close-btn">
+         <i class="fas fa-times"></i>
+      </div>
+   
+      <div class="profile">
+         <img src="/images/pic-1.jpg" class="image" alt="">
+         <h3 class="name">Nguyễn Văn A</h3>
+         <p class="role"> </p>
+         <a href="/profile" class="btn">view profile</a>
+      </div>
+   
+      <nav class="navbar">
+         <a href="/">       <div><i class="fas fa-home">           </div></i><span>Home</span></a>
+         <a href="/predict"><div><i class="fas fa-chart-simple">   </div></i><span>Predict</span></a>
+         <a href="/about">  <div><i class="fas fa-question">       </div></i><span>About Us</span></a>
+         <a href="/doctors"><div><i class="fas fa-chalkboard-user"></div></i><span>Doctors</span></a>
+         <a href="/contact"><div><i class="fas fa-headset">        </div></i><span>Contact Us</span></a>
+      </nav>
+   
+   </div>
+
+<section class="home-grid">
+
+   <h1 class="heading">quick options</h1>
+
+   <div class="box-container">
+
+
+      <div class="box">
+         <h3 class="title">top categories</h3>
+         <div class="flex">
+            <a href="#"><i class="fas fa-code"></i><span>Doctor</span></a>
+            <a href="#"><i class="fas fa-chart-simple"></i><span>Medical Consultation</span></a>
+            <a href="#"><i class="fas fa-pen"></i><span>Therapy</span></a>
+            <a href="#"><i class="fas fa-chart-line"></i><span>Healthcare Plans</span></a>
+            <a href="#"><i class="fas fa-music"></i><span>Medical Records</span></a>
+            <a href="#"><i class="fas fa-camera"></i><span>Emergency Services</span></a>
+            <a href="#"><i class="fas fa-cog"></i><span>Prescriptions</span></a>
+            <a href="#"><i class="fas fa-vial"></i><span>Surgeries</span></a>
+         </div>
+      </div>
+
+      <div class="box">
+         <h3 class="title">popular topics</h3>
+         <div class="flex">
+            <a href="#"><i class="fab fa-html5"></i><span>Cataract Surgery</span></a>
+            <a href="#"><i class="fab fa-css3"></i><span>LASIK Surgery</span></a>
+            <a href="#"><i class="fab fa-js"></i><span>Eye Examination</span></a>
+            <a href="#"><i class="fab fa-react"></i><span>Glaucoma Management</span></a>
+            <a href="#"><i class="fab fa-php"></i><span>Retina Treatments</span></a>
+            <a href="#"><i class="fab fa-bootstrap"></i><span>Pediatric Eye Care</span></a>
+         </div>
+      </div>
+
+      <div class="box">
+         <h3 class="title">book an appointment</h3>
+         <p class="doctor">Schedule your next appointment with ease. Get expert care from licensed professionals right from your home or at our clinic. Fast and convenient healthcare at your fingertips!</p>
+         <a href="/doctors" class="inline-btn">get started</a>
+      </div>
+
+   </div>
+
+</section>
+
+<!-- what are you looking at >:((( -->
+
+<!-- checking your own thing >:((( -->
+<!-- custom js file link  -->
+<script src="/.global/script.js"></script>
+
+   
+</body>
+</html>
